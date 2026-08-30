@@ -3,7 +3,7 @@
  * Angangxi ⇄ Qiqihar
  */
 
-const API_BASE = 'https://carpool.acuskali.workers.dev/api';
+const API_BASE = 'https://lucky-violet-2a8d.j-a25.workers.dev/';
 
 // ─── State ──────────────────────────────────────────────────
 let currentDriverRoute = '';
