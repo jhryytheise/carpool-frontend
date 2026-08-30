@@ -3,7 +3,7 @@
  * Angangxi ⇄ Qiqihar
  */
 
-const API_BASE = 'https://lucky-violet-2a8d.j-a25.workers.dev/';
+const API_BASE = 'https://lucky-violet-2a8d.j-a25.workers.dev/api';
 
 // ─── State ──────────────────────────────────────────────────
 let currentDriverRoute = '';
